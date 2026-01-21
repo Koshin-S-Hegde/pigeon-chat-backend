@@ -1,0 +1,30 @@
+{
+  "name": "pigeon-chat-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx tsx --env-file=.env --watch  src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Koshin-S-Hegde/pigeon-chat-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Koshin-S-Hegde/pigeon-chat-backend/issues"
+  },
+  "homepage": "https://github.com/Koshin-S-Hegde/pigeon-chat-backend#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.9"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.1.5"
+  }
+}
